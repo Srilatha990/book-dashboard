@@ -1,70 +1,111 @@
-# Getting Started with Create React App
+Book Management Dashboard -
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple Book Management System built with React.js and JSON Server that allows users to add, edit, delete, search, and filter books.
 
-## Available Scripts
+This project was created as part of an assessment to demonstrate React skills, CRUD operations, state management, form handling, and UI responsiveness.
 
-In the project directory, you can run:
+Features -
 
-### `npm start`
+- Add a Book – with Title, Author, Genre, Year, Status
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Edit a Book – update details dynamically
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Delete a Book – remove a book with confirmation
 
-### `npm test`
+- Search Books – search by Title or Author
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Filter by Status & Genre – filter books instantly
 
-### `npm run build`
+- Pagination – supports multiple pages (10 books per page)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Responsive Design – works across desktop, tablet, and mobile
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Loader Component – shown while fetching data
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Tech Stack -
 
-### `npm run eject`
+Frontend: React.js (Hooks, React Router, React Bootstrap, React Hook Form)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Backend (Mock API): JSON Server
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Styling: Bootstrap 5 (via React Bootstrap)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+API Calls: Axios
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Project Structure -
+src/
+│── api/            # API functions (axios + json-server)
+│── components/     # Reusable components (Navbar, Loader, BookTable, etc.)
+│── pages/          # Pages (Dashboard, AddBook, EditBook)
+│── App.js          # Routes & App entry
+│── index.js        # React entry point
+db.json             # JSON Server mock backend
 
-## Learn More
+Installation & Setup -
+1. Clone the Repository
+git clone https://github.com/Srilatha990/book-dashboard.git
+cd book-dashboard
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+2. Install Dependencies
+npm install
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. Start JSON Server (Backend)
+npx json-server --watch db.json --port 5000
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+This will start a mock API at:
+ -> http://localhost:5000/books
 
-### Analyzing the Bundle Size
+4. Start React App (Frontend)
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
+Runs the frontend on  http://localhost:3000
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Usage Flow -
 
-### Advanced Configuration
+-> Navigate to Dashboard (/)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+-> View all books in a table with pagination
 
-### Deployment
+-> Use search, filter by status, and filter by genre
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+-> Perform CRUD operations
 
-### `npm run build` fails to minify
+-> Click + Add Book button
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+-> Fill in form → Add new book
+
+-> Edit or Delete any book from the list
+
+Deployment -
+
+Frontend (Optional): Can be deployed to Netlify/Vercel
+
+Backend: Since it uses JSON Server, backend should be run locally
+
+Note: The live demo (if deployed) will only show the frontend UI.  
+For full CRUD functionality, you must run the JSON Server locally.
+
+
+## Screenshots -
+
+### Dashboard
+![Dashboard](./screenshots/Screenshot1.png)
+
+### Add Book
+![Add Book](./screenshots/Screenshot4.png)
+
+### Pagination
+![Pagination](./screenshots/Screenshot2.png)
+
+### Mobile view
+![Mobile View](./screenshots/Screenshot3.png)
+
+
+Author -
+
+D.Srilatha
+[LinkedIn](https://www.linkedin.com/in/srilatha69/)
+
+[GitHub](https://github.com/Srilatha990)
